@@ -1,0 +1,17 @@
+# Credentials
+.env
+
+# Generated at runtime
+output/
+.truid.cache
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/

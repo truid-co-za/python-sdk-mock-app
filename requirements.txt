@@ -1,0 +1,5 @@
+# truID Connect Python SDK (published to PyPI / truID's package index)
+truid-sdk>=1.2.2
+
+# Loads the local .env file in this example
+python-dotenv>=1.0.0
